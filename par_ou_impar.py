@@ -24,7 +24,7 @@ while True:
             print('voce perdeu!')
             break
     print( ' vamos jogar novamente..')
-print(f' GAME OVER, voçê vinceu {v} vezes')
+print(f' GAME OVER, voçê venceu {v} vezes')
 
 time.sleep(10)
 
